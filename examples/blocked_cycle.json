@@ -1,0 +1,10 @@
+{
+  "items": ["wood", "plank", "handle", "blade", "sword"],
+  "seeds": ["wood"],
+  "recipes": [
+    {"id": "saw", "output": "plank", "inputs": ["wood"]},
+    {"id": "handle_from_blade", "output": "handle", "inputs": ["blade"]},
+    {"id": "blade_from_handle", "output": "blade", "inputs": ["handle"]},
+    {"id": "assemble_sword", "output": "sword", "inputs": ["handle", "blade"]}
+  ]
+}

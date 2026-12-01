@@ -1,0 +1,10 @@
+{
+  "items": ["seed", "a", "b", "c"],
+  "seeds": ["seed"],
+  "recipes": [
+    {"id": "a_from_b", "output": "a", "inputs": ["b"]},
+    {"id": "b_from_a", "output": "b", "inputs": ["a"]},
+    {"id": "a_from_seed", "output": "a", "inputs": ["seed"]},
+    {"id": "combine", "output": "c", "inputs": ["a", "b"]}
+  ]
+}

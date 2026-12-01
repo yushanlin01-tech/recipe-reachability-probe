@@ -1,0 +1,9 @@
+{
+  "items": ["water", "ice", "steam"],
+  "seeds": ["water"],
+  "recipes": [
+    {"id": "freeze", "output": "ice", "inputs": ["water"]},
+    {"id": "melt", "output": "water", "inputs": ["ice"]},
+    {"id": "boil", "output": "steam", "inputs": ["water"]}
+  ]
+}
